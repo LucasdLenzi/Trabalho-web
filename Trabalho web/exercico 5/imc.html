@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 5 - IMC</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f2f2f2;
+            padding-top: 50px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            background: #28a745;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1e7e34;
+        }
+
+        #resultado {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Cálculo de IMC</h1>
+
+<button onclick="calcularIMC()">Calcular IMC</button>
+
+<div id="resultado"></div>
+
+<script>
+function calcularIMC() {
+
+    let nome = prompt("Digite seu nome:");
+    let altura = parseFloat(prompt("Digite sua altura em cm:"));
+    let peso = parseFloat(prompt("Digite seu peso em kg:"));
+
+    // Converter cm → metros
+    altura = altura / 100;
+
+    let imc = peso / (altura * altura);
+    let classificacao = "";
+
+    if (imc < 16) classificacao = "Baixo peso muito grave";
+    else if (imc < 17) classificacao = "Baixo peso grave";
+    else if (imc < 18.5) classificacao = "Baixo peso";
+    else if (imc < 25) classificacao = "Peso normal";
+    else if (imc < 30) classificacao = "Sobrepeso";
+    else if (imc < 35) classificacao = "Obesidade grau I";
+    else if (imc < 40) classificacao = "Obesidade grau II";
+    else classificacao = "Obesidade grau III";
+
+    // ALERT (garante requisito)
+    alert(nome + " possui IMC = " + imc.toFixed(2) +
+    "\nClassificação: " + classificacao);
+
+    // MOSTRAR NA TELA
+    document.getElementById("resultado").innerHTML =
+        nome + " possui IMC = " + imc.toFixed(2) +
+        "<br>Classificação: " + classificacao;
+}
+</script>
+
+</body>
+</html>

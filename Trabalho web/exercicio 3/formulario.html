@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>"Exercício feito por Lucas"</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background: #f2f2f2;
+            padding-top: 50px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            border-radius: 8px;
+            border: none;
+            background: #007bff;
+            color: white;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+    </style>
+</head>
+<body>
+
+<h1 id="titulo">Título original</h1>
+<p>Como você quiser</p>
+<div>Escolha seu titulo</div>
+<input type="text" placeholder="Digite algo aqui">
+<h2>Subtítulo</h2>
+
+<button onclick="alterarTexto()">Alterar Título</button>
+
+<script>
+function alterarTexto() {
+    let novoTexto = prompt("Digite um novo título:");
+    document.getElementById("titulo").innerHTML = novoTexto;
+}
+</script>
+
+</body>
+</html>

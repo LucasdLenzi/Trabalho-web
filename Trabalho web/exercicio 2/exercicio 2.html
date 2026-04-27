@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <title>Exercício 2 - Variáveis</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f2f2;
+            text-align: center;
+            padding-top: 50px;
+        }
+
+        h1 {
+            color: #333;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 16px;
+            background: #007bff;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #0056b3;
+        }
+
+        .resultado {
+            margin-top: 20px;
+            font-size: 18px;
+            color: #222;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Exercício 2 - JavaScript</h1>
+<p>Clique no botão para ver os dados</p>
+
+<button onclick="mostrarDados()">Mostrar Variáveis</button>
+
+<div id="resultado" class="resultado"></div>
+
+<script>
+function mostrarDados() {
+
+    let nome = "Lucas";
+    let idade = 19;
+    let altura = 1.75;
+    let estudante = true;
+
+    // ALERT (obrigatório)
+    alert("Nome: " + nome + " | Tipo: " + typeof nome);
+
+    // CONSOLE (obrigatório)
+    console.log("===== RESULTADOS =====");
+    console.log("Nome:", nome, "| Tipo:", typeof nome);
+    console.log("Idade:", idade, "| Tipo:", typeof idade);
+    console.log("Altura:", altura, "| Tipo:", typeof altura);
+    console.log("Estudante:", estudante, "| Tipo:", typeof estudante);
+
+    // MOSTRAR NA TELA (diferencial)
+    document.getElementById("resultado").innerHTML =
+        "Nome: " + nome + " (" + typeof nome + ")<br>" +
+        "Idade: " + idade + " (" + typeof idade + ")<br>" +
+        "Altura: " + altura + " (" + typeof altura + ")<br>" +
+        "Estudante: " + estudante + " (" + typeof estudante + ")";
+}
+</script>
+
+</body>
+</html>
